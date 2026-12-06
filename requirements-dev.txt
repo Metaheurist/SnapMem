@@ -7,7 +7,7 @@ pytest-cov==7.1.0
 pytest-benchmark==5.3.1
 ruff==0.17.6
 # Pulled in by pip-audit. Pinned because releases before 4.2.1 follow symlinks out of the lock directory.
-filelock==4.2.12
+filelock==4.3.0
 # Pulled in by bandit and cyclonedx. Pinned because releases before 84.1.0 are vulnerable (GHSA-xmj3-9gf7-h52w).
 setuptools==84.2.1
 bandit[sarif]==1.9.4
