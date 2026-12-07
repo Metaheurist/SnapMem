@@ -1,20 +1,20 @@
 -r requirements.txt
-flet-cli==1.1.2
-flet-web==1.1.2
+flet-cli==1.1.4
+flet-web==1.1.4
 pyinstaller==6.22.3
 pytest==9.2.0
 pytest-cov==7.1.0
 pytest-benchmark==5.3.1
 ruff==0.17.6
 # Pulled in by pip-audit. Pinned because releases before 4.2.1 follow symlinks out of the lock directory.
-filelock==4.2.12
+filelock==4.3.2
 # Pulled in by bandit and cyclonedx. Pinned because releases before 84.1.0 are vulnerable (GHSA-xmj3-9gf7-h52w).
 setuptools==84.2.1
 bandit[sarif]==1.9.4
 pip-audit==2.10.1
 # Explicit extra so --require-hashes installs match pip-audit's CacheControl[filecache] dep.
 cachecontrol[filecache]==0.15.0
-cyclonedx-bom==9.0.0
+cyclonedx-bom==9.0.2
 
 # Pulled in by fastapi (via flet-web). Pinned because 1.45.1 has ReDoS in TraceContextTextMapPropagator (CVE-2026-126360).
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
