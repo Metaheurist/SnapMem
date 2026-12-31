@@ -1,6 +1,6 @@
-flet==1.1.4
-flet-desktop==1.1.4
-playwright==1.66.0
+flet==1.2.2
+flet-desktop==1.2.2
+playwright==1.66.1
 pillow==13.0.0
 # Pulled in by httpx. Pinned because releases before 2026.10.19 trust a compromised CA (PYSEC-2026-4320).
 certifi==2026.11.20
