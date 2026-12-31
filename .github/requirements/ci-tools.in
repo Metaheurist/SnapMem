@@ -1,6 +1,6 @@
 # CI-only tools for the lint, Bandit and pip-audit jobs. Versions mirror requirements-dev.txt.
-ruff==0.17.7
-filelock==4.5.0
+ruff==0.17.8
+filelock==4.7.0
 setuptools==84.2.1
 certifi==2026.11.20
 bandit[sarif]==1.9.4
