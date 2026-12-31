@@ -1,0 +1,6 @@
+# Pillow 13.0.0: ImageMath integer divide/modulo crash. This app never uses PIL.ImageMath,
+# and no fixed Pillow release exists yet. Remove once a fixed Pillow ships.
+[[IgnoredVulns]]
+id = "GHSA-rr9w-vmjp-9cg9"
+ignoreUntil = 2027-03-31
+reason = "Pillow 13.0.0 ImageMath integer divide/modulo crash (CVE-2026-137940); unused by this app and no fixed Pillow release exists yet. Remove once a fixed Pillow ships."
